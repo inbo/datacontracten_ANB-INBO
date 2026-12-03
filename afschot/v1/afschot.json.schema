@@ -13,6 +13,11 @@
       "description": "Unieke identifier van de melding (UUID v4)",
       "examples": ["4ed161b5-0d3c-4f06-8381-5f14678e13da"]
     },
+    "Version": {
+      "type": "string",
+      "description": "Versienummer van het datacontract waarmee deze afschotmelding werd aangemaakt of voor het laatst bijgewerkt (bv. 1.0.0).",
+      "examples": ["1.0.0"]
+    },
     "MeldingAfschotId": {
       "type": "integer",
       "minimum": 1,
@@ -190,6 +195,7 @@
   },
   "required": [
     "MeldingGuid",
+    "Version",
     "MeldingAfschotId",
     "Jaartal",
     "OndertekenaarAchternaam",
